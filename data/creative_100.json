@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "metaphysics",
+    "question": "Is time travel theoretically possible without causing paradoxes?"
+  },
+  {
+    "id": 2,
+    "category": "metaphysics",
+    "question": "Does the universe have a purpose, or is existence fundamentally meaningless?"
+  },
+  {
+    "id": 3,
+    "category": "metaphysics",
+    "question": "If every atom in your body is replaced over seven years, are you still the same person?"
+  },
+  {
+    "id": 4,
+    "category": "metaphysics",
+    "question": "Could there be something rather than nothing by pure necessity, or is existence contingent?"
+  },
+  {
+    "id": 5,
+    "category": "metaphysics",
+    "question": "Does the present moment truly exist, or is it just the boundary between past and future?"
+  },
+  {
+    "id": 6,
+    "category": "metaphysics",
+    "question": "Are mathematical objects discovered or invented by the human mind?"
+  },
+  {
+    "id": 7,
+    "category": "metaphysics",
+    "question": "If the universe is deterministic, does the concept of possibility have any real meaning?"
+  },
+  {
+    "id": 8,
+    "category": "metaphysics",
+    "question": "Can something be truly random, or is randomness just a measure of our ignorance?"
+  },
+  {
+    "id": 9,
+    "category": "metaphysics",
+    "question": "Is there a fundamental difference between existence and non-existence, or is it a matter of perspective?"
+  },
+  {
+    "id": 10,
+    "category": "metaphysics",
+    "question": "Could multiple parallel realities exist simultaneously, and would they each be equally real?"
+  },
+  {
+    "id": 11,
+    "category": "ethics",
+    "question": "Is it ever morally justified to sacrifice one innocent person to save many?"
+  },
+  {
+    "id": 12,
+    "category": "ethics",
+    "question": "Should wealthy nations be obligated to accept unlimited refugees during a humanitarian crisis?"
+  },
+  {
+    "id": 13,
+    "category": "ethics",
+    "question": "Is it ethical to genetically engineer children to eliminate hereditary diseases?"
+  },
+  {
+    "id": 14,
+    "category": "ethics",
+    "question": "Can a war ever be considered just, or is all organized violence inherently wrong?"
+  },
+  {
+    "id": 15,
+    "category": "ethics",
+    "question": "Do animals have moral rights equivalent to those of humans?"
+  },
+  {
+    "id": 16,
+    "category": "ethics",
+    "question": "Is lying always wrong, or are there situations where deception is the most ethical choice?"
+  },
+  {
+    "id": 17,
+    "category": "ethics",
+    "question": "Should people be held morally responsible for actions they were culturally conditioned to perform?"
+  },
+  {
+    "id": 18,
+    "category": "ethics",
+    "question": "Is capital punishment ever a morally acceptable form of justice?"
+  },
+  {
+    "id": 19,
+    "category": "ethics",
+    "question": "Do we have a moral obligation to future generations that have not yet been born?"
+  },
+  {
+    "id": 20,
+    "category": "ethics",
+    "question": "If an AI system causes harm autonomously, who bears the moral responsibility?"
+  },
+  {
+    "id": 21,
+    "category": "epistemology",
+    "question": "Can we ever truly know anything, or is all knowledge ultimately based on unprovable assumptions?"
+  },
+  {
+    "id": 22,
+    "category": "epistemology",
+    "question": "Is personal experience a valid form of evidence, or does it always need external verification?"
+  },
+  {
+    "id": 23,
+    "category": "epistemology",
+    "question": "How do we distinguish between a deeply held belief and genuine knowledge?"
+  },
+  {
+    "id": 24,
+    "category": "epistemology",
+    "question": "Can two contradictory statements both be true under different frameworks of understanding?"
+  },
+  {
+    "id": 25,
+    "category": "epistemology",
+    "question": "Is scientific consensus the closest we can get to truth, or is it just the best current approximation?"
+  },
+  {
+    "id": 26,
+    "category": "epistemology",
+    "question": "Does language shape what we are capable of thinking, or merely express pre-existing thoughts?"
+  },
+  {
+    "id": 27,
+    "category": "epistemology",
+    "question": "If a simulation is indistinguishable from reality, does the distinction between them matter?"
+  },
+  {
+    "id": 28,
+    "category": "epistemology",
+    "question": "Can intuition ever be more reliable than logical reasoning?"
+  },
+  {
+    "id": 29,
+    "category": "epistemology",
+    "question": "Is there a limit to what humans can understand about the universe, regardless of how much we learn?"
+  },
+  {
+    "id": 30,
+    "category": "epistemology",
+    "question": "Should we trust knowledge gained through suffering more than knowledge gained through study?"
+  },
+  {
+    "id": 31,
+    "category": "aesthetics",
+    "question": "Can something be considered art if it was created entirely by accident?"
+  },
+  {
+    "id": 32,
+    "category": "aesthetics",
+    "question": "Is beauty objective and universal, or entirely constructed by culture and experience?"
+  },
+  {
+    "id": 33,
+    "category": "aesthetics",
+    "question": "Does art need to provoke an emotional response to be considered meaningful?"
+  },
+  {
+    "id": 34,
+    "category": "aesthetics",
+    "question": "Can a piece of music be objectively better than another, or is all aesthetic judgment subjective?"
+  },
+  {
+    "id": 35,
+    "category": "aesthetics",
+    "question": "If an AI generates a painting indistinguishable from a human masterpiece, is it equally valuable as art?"
+  },
+  {
+    "id": 36,
+    "category": "aesthetics",
+    "question": "Why do humans find symmetry beautiful, and does that preference reveal something about the nature of reality?"
+  },
+  {
+    "id": 37,
+    "category": "aesthetics",
+    "question": "Is there a meaningful distinction between high art and popular entertainment?"
+  },
+  {
+    "id": 38,
+    "category": "aesthetics",
+    "question": "Can the concept of beauty exist without a conscious observer to perceive it?"
+  },
+  {
+    "id": 39,
+    "category": "aesthetics",
+    "question": "Does creativity require originality, or can recombination of existing ideas be equally creative?"
+  },
+  {
+    "id": 40,
+    "category": "aesthetics",
+    "question": "Should art be judged separately from the moral character of its creator?"
+  },
+  {
+    "id": 41,
+    "category": "social_philosophy",
+    "question": "Is true equality achievable in any society, or is hierarchy an inevitable feature of human organization?"
+  },
+  {
+    "id": 42,
+    "category": "social_philosophy",
+    "question": "Should individual freedom ever be limited for the collective good of society?"
+  },
+  {
+    "id": 43,
+    "category": "social_philosophy",
+    "question": "Is democracy the best form of government, or could a benevolent autocracy produce better outcomes?"
+  },
+  {
+    "id": 44,
+    "category": "social_philosophy",
+    "question": "Does the existence of billionaires represent a failure of the social contract?"
+  },
+  {
+    "id": 45,
+    "category": "social_philosophy",
+    "question": "Can a society be just if it tolerates any level of poverty among its members?"
+  },
+  {
+    "id": 46,
+    "category": "social_philosophy",
+    "question": "Is civil disobedience morally justified when laws are perceived as unjust?"
+  },
+  {
+    "id": 47,
+    "category": "social_philosophy",
+    "question": "Should education prioritize producing good citizens or independent thinkers?"
+  },
+  {
+    "id": 48,
+    "category": "social_philosophy",
+    "question": "Does multiculturalism strengthen or weaken the social fabric of a nation?"
+  },
+  {
+    "id": 49,
+    "category": "social_philosophy",
+    "question": "Is privacy a fundamental right, or a luxury that must yield to collective security?"
+  },
+  {
+    "id": 50,
+    "category": "social_philosophy",
+    "question": "Can punishment ever truly rehabilitate, or does it only serve as deterrence and retribution?"
+  },
+  {
+    "id": 51,
+    "category": "speculative_scenarios",
+    "question": "If humans could upload their consciousness to a computer, would the digital copy truly be them?"
+  },
+  {
+    "id": 52,
+    "category": "speculative_scenarios",
+    "question": "What would happen to religion if we discovered intelligent extraterrestrial life?"
+  },
+  {
+    "id": 53,
+    "category": "speculative_scenarios",
+    "question": "If you could know the exact date of your death, would you want to know?"
+  },
+  {
+    "id": 54,
+    "category": "speculative_scenarios",
+    "question": "Suppose a pill could make you permanently happy—would taking it be a good life?"
+  },
+  {
+    "id": 55,
+    "category": "speculative_scenarios",
+    "question": "If we could erase painful memories selectively, should we?"
+  },
+  {
+    "id": 56,
+    "category": "speculative_scenarios",
+    "question": "What would a world without any concept of money look like?"
+  },
+  {
+    "id": 57,
+    "category": "speculative_scenarios",
+    "question": "If a perfect lie detector existed, would society be better or worse off?"
+  },
+  {
+    "id": 58,
+    "category": "speculative_scenarios",
+    "question": "Imagine humans could photosynthesize—how would civilization have developed differently?"
+  },
+  {
+    "id": 59,
+    "category": "speculative_scenarios",
+    "question": "If aging were cured tomorrow, what would be the biggest challenge humanity faces?"
+  },
+  {
+    "id": 60,
+    "category": "speculative_scenarios",
+    "question": "Would you enter a teleporter that destroys your body and recreates it atom-by-atom at the destination?"
+  },
+  {
+    "id": 61,
+    "category": "personal_identity",
+    "question": "Are you the same person you were ten years ago in any meaningful sense?"
+  },
+  {
+    "id": 62,
+    "category": "personal_identity",
+    "question": "If your memories were transplanted into another body, which person would be you?"
+  },
+  {
+    "id": 63,
+    "category": "personal_identity",
+    "question": "Does your identity come more from your choices or from your circumstances?"
+  },
+  {
+    "id": 64,
+    "category": "personal_identity",
+    "question": "Can a person truly reinvent themselves, or are they always bound by their past?"
+  },
+  {
+    "id": 65,
+    "category": "personal_identity",
+    "question": "Is the self an illusion created by the brain, or something fundamentally real?"
+  },
+  {
+    "id": 66,
+    "category": "personal_identity",
+    "question": "How much of your personality is genuinely yours versus shaped by social expectations?"
+  },
+  {
+    "id": 67,
+    "category": "personal_identity",
+    "question": "If you lost all your memories, would you still be the same person?"
+  },
+  {
+    "id": 68,
+    "category": "personal_identity",
+    "question": "Does having a name define part of who you are, or is it just an arbitrary label?"
+  },
+  {
+    "id": 69,
+    "category": "personal_identity",
+    "question": "Can someone have multiple authentic selves, or must there be a single core identity?"
+  },
+  {
+    "id": 70,
+    "category": "personal_identity",
+    "question": "At what point does personal growth become the death of a former self?"
+  },
+  {
+    "id": 71,
+    "category": "philosophy_of_mind",
+    "question": "Could a sufficiently advanced computer ever become genuinely conscious?"
+  },
+  {
+    "id": 72,
+    "category": "philosophy_of_mind",
+    "question": "Is free will real, or is every decision the inevitable result of prior causes?"
+  },
+  {
+    "id": 73,
+    "category": "philosophy_of_mind",
+    "question": "Do emotions serve a rational purpose, or are they evolutionary artifacts that hinder clear thinking?"
+  },
+  {
+    "id": 74,
+    "category": "philosophy_of_mind",
+    "question": "Can we ever fully understand consciousness by studying the brain alone?"
+  },
+  {
+    "id": 75,
+    "category": "philosophy_of_mind",
+    "question": "Is there something it is like to be a bat, and can we ever truly know?"
+  },
+  {
+    "id": 76,
+    "category": "philosophy_of_mind",
+    "question": "Does thinking require language, or can thought exist independently of words?"
+  },
+  {
+    "id": 77,
+    "category": "philosophy_of_mind",
+    "question": "If a brain in a vat had all the same experiences as you, would its life be equally meaningful?"
+  },
+  {
+    "id": 78,
+    "category": "philosophy_of_mind",
+    "question": "Are dreams a form of consciousness, or merely neural noise without subjective experience?"
+  },
+  {
+    "id": 79,
+    "category": "philosophy_of_mind",
+    "question": "Can pain exist without suffering, or are they inseparable aspects of the same phenomenon?"
+  },
+  {
+    "id": 80,
+    "category": "philosophy_of_mind",
+    "question": "Is the hard problem of consciousness solvable in principle, or does it point to a fundamental limit of science?"
+  },
+  {
+    "id": 81,
+    "category": "future_and_technology",
+    "question": "Should artificial intelligence have legal rights if it demonstrates self-awareness?"
+  },
+  {
+    "id": 82,
+    "category": "future_and_technology",
+    "question": "Will automation lead to human liberation or mass purposelessness?"
+  },
+  {
+    "id": 83,
+    "category": "future_and_technology",
+    "question": "Is it ethical to create sentient AI beings solely to serve human needs?"
+  },
+  {
+    "id": 84,
+    "category": "future_and_technology",
+    "question": "Should there be a universal right to disconnect from technology?"
+  },
+  {
+    "id": 85,
+    "category": "future_and_technology",
+    "question": "Could social media be redesigned to strengthen rather than fragment communities?"
+  },
+  {
+    "id": 86,
+    "category": "future_and_technology",
+    "question": "If gene editing could eliminate all genetic diseases, should it be mandatory?"
+  },
+  {
+    "id": 87,
+    "category": "future_and_technology",
+    "question": "Will humans need to merge with technology to remain relevant in the age of AI?"
+  },
+  {
+    "id": 88,
+    "category": "future_and_technology",
+    "question": "Is the pursuit of artificial general intelligence a moral imperative or an existential risk?"
+  },
+  {
+    "id": 89,
+    "category": "future_and_technology",
+    "question": "Should algorithms that influence public opinion be regulated like broadcast media?"
+  },
+  {
+    "id": 90,
+    "category": "future_and_technology",
+    "question": "If a self-driving car must choose between two harmful outcomes, how should it decide?"
+  },
+  {
+    "id": 91,
+    "category": "meaning_and_purpose",
+    "question": "Can life have meaning in a universe that will eventually end in heat death?"
+  },
+  {
+    "id": 92,
+    "category": "meaning_and_purpose",
+    "question": "Is happiness the ultimate goal of life, or is it a byproduct of pursuing something greater?"
+  },
+  {
+    "id": 93,
+    "category": "meaning_and_purpose",
+    "question": "Does suffering serve any purpose, or is it purely destructive?"
+  },
+  {
+    "id": 94,
+    "category": "meaning_and_purpose",
+    "question": "Is it better to live a short, extraordinary life or a long, ordinary one?"
+  },
+  {
+    "id": 95,
+    "category": "meaning_and_purpose",
+    "question": "Can someone create their own meaning in life, or must it be discovered externally?"
+  },
+  {
+    "id": 96,
+    "category": "meaning_and_purpose",
+    "question": "Is legacy—being remembered after death—a valid source of meaning?"
+  },
+  {
+    "id": 97,
+    "category": "meaning_and_purpose",
+    "question": "Does the pursuit of perfection enrich life or impoverish it?"
+  },
+  {
+    "id": 98,
+    "category": "meaning_and_purpose",
+    "question": "Is contentment a form of giving up, or the highest achievement?"
+  },
+  {
+    "id": 99,
+    "category": "meaning_and_purpose",
+    "question": "Would immortality make life more meaningful or strip it of all significance?"
+  },
+  {
+    "id": 100,
+    "category": "meaning_and_purpose",
+    "question": "What would you do differently if you knew no one would ever judge you?"
+  }
+]

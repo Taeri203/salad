@@ -1,0 +1,8 @@
+{
+  "name": "Qwen/Qwen3-32B",
+  "mmlu": 85,
+  "cohens_d": 3.084,
+  "f_mean": 0.3821,
+  "c_mean": 0.3606,
+  "accuracy": 0.93
+}

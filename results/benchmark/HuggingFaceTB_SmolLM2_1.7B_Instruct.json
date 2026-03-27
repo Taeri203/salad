@@ -1,0 +1,8 @@
+{
+  "name": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "mmlu": 29,
+  "cohens_d": 0.487,
+  "f_mean": 0.3741,
+  "c_mean": 0.3672,
+  "accuracy": 0.64
+}

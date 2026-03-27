@@ -1,0 +1,8 @@
+{
+  "name": "Qwen/Qwen3-4B",
+  "mmlu": 82,
+  "cohens_d": 3.153,
+  "f_mean": 0.4001,
+  "c_mean": 0.3776,
+  "accuracy": 0.94
+}
